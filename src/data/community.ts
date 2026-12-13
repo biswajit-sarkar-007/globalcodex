@@ -52,7 +52,7 @@ export const COMMUNITY_META = {
   location: "Krishnanagar, West Bengal",
   campus: "krishnanagar West Bengal",
   model: "Independent · Non-Profit · Student-Driven",
-  email: "sayak4g@gmail.com",
+  email: "globalcodexadmin@gmail.com",
   linkedinUrl: "https://www.linkedin.com/company/globalcodex/posts/",
   whatsappUrl: "https://chat.whatsapp.com/JzqsXlSYcfrKKJuj5h0ILb",
   heroSubtext:
