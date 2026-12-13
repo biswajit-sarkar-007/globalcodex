@@ -1,6 +1,7 @@
-import { ArrowUpRight, MapPin } from 'lucide-react'
+import { ArrowUp, ArrowUpRight, MapPin } from 'lucide-react'
 import { COMMUNITY_META } from '../data/community'
 import { useUiSound } from '../lib/useUiSound'
+import { BeamWrap } from './ui/BeamWrap'
 
 type FooterProps = {
   onOpenPrivacy: () => void
@@ -155,13 +156,29 @@ export function Footer({ onOpenPrivacy }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-neutral-200 pt-6 text-[12px] text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-4 border-t border-neutral-200 pt-6 text-[12px] text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
           <div>
             © {new Date().getFullYear()} {COMMUNITY_META.name} · {COMMUNITY_META.location} · An
             independent, non-profit student community.
           </div>
-          <div className="font-mono text-[11px] text-neutral-400">
-            No fake metrics · Built by students
+          <div className="flex items-center gap-4">
+            <span className="font-mono text-[11px] text-neutral-400">
+              No fake metrics · Built by students
+            </span>
+            <BeamWrap colorVariant="ocean">
+              <button
+                type="button"
+                onClick={() => {
+                  playClick()
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                }}
+                aria-label="Scroll to top"
+                title="Back to top"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-neutral-950 text-white shadow-sm transition-transform hover:bg-neutral-800 active:scale-95"
+              >
+                <ArrowUp size={15} />
+              </button>
+            </BeamWrap>
           </div>
         </div>
       </div>

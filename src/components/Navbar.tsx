@@ -76,9 +76,9 @@ export function Navbar() {
             <a
               href="#join"
               onClick={playClick}
-              className="inline-flex min-h-[38px] items-center justify-center rounded-full bg-neutral-950 px-4 py-2 text-[13.5px] font-medium tracking-[-0.01em] text-white shadow-sm transition-all hover:bg-neutral-800 active:scale-[0.97]"
+              className="inline-flex min-h-[32px] items-center justify-center rounded-full bg-neutral-950 px-3 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-white shadow-sm transition-all hover:bg-neutral-800 active:scale-[0.97] sm:min-h-[38px] sm:px-4 sm:py-2 sm:text-[13.5px]"
             >
-              Join Our Community
+              Join Community
             </a>
           </BorderBeam>
 
