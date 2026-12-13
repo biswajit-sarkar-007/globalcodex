@@ -1,0 +1,82 @@
+.gcx-term-stage .ss-stage {
+  overflow: hidden;
+  background: #f5f5f7;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.07);
+}
+
+.gcx-term-win {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 500px;
+  box-shadow: var(--ss-shadow-hero);
+}
+
+.gcx-term-stage .ss-stage[data-layout='compact'] .gcx-term-win {
+  top: 16px;
+  left: 16px;
+  width: 342px;
+}
+
+.gcx-term-body {
+  min-height: 240px;
+  padding: 18px 20px;
+  background: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.gcx-term-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0a0a0a;
+}
+
+.gcx-term-prompt {
+  color: #0284c7;
+}
+
+.gcx-term-cmd {
+  color: #0a0a0a;
+  font-weight: 500;
+}
+
+.gcx-term-out {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #525252;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.gcx-term-out[data-on] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gcx-term-ok {
+  color: #16a34a;
+  width: 1ch;
+  flex: none;
+}
+
+.gcx-term-blue {
+  color: #0284c7;
+  width: 1ch;
+  flex: none;
+}
+
+.gcx-term-filler {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}

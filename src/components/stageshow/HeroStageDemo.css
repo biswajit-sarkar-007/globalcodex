@@ -1,0 +1,182 @@
+.gcx-hero-stage .ss-stage {
+  overflow: hidden;
+  background: #f5f5f7;
+  border-radius: 22px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.08);
+}
+
+.gcx-hero-win {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  width: 572px;
+  box-shadow: var(--ss-shadow-hero);
+}
+
+.gcx-hero-stage .ss-stage[data-layout='compact'] .gcx-hero-win {
+  top: 16px;
+  left: 14px;
+  width: 344px;
+}
+
+.gcx-side {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 14px 10px;
+}
+
+.gcx-side-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: var(--ss-radius-sm);
+}
+
+.gcx-side-item[data-active] {
+  background: var(--ss-ink-1);
+}
+
+.gcx-win-body {
+  min-height: 360px;
+  padding: 18px 34px 0 20px;
+  background: var(--ss-surface);
+}
+
+.gcx-hero-stage .ss-stage[data-layout='compact'] .gcx-win-body {
+  padding: 16px 24px 0 16px;
+}
+
+.gcx-win-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.gcx-win-title {
+  color: var(--ss-text-strong);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.gcx-win-pill {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ss-text-faint);
+  padding: 3px 8px;
+  border-radius: 9999px;
+  border: 1px solid var(--ss-line);
+}
+
+.gcx-track-list {
+  border-top: 1px solid var(--ss-line-faint);
+}
+
+.gcx-track-row {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  height: 58px;
+  border-bottom: 1px solid var(--ss-line-faint);
+}
+
+.gcx-track-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--ss-ink-1);
+  color: var(--ss-text-strong);
+}
+
+.gcx-track-meta {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.gcx-track-name {
+  color: var(--ss-text-strong);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gcx-track-sub {
+  color: var(--ss-text);
+  font-size: 11.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gcx-join-action {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  cursor: default;
+  appearance: none;
+}
+
+.gcx-status-badge--muted {
+  opacity: 0.72;
+}
+
+.gcx-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ss-text-faint);
+  transition: background-color 0.24s ease;
+}
+
+.gcx-dot[data-on] {
+  background: currentColor;
+}
+
+.gcx-label-morph {
+  display: grid;
+  justify-items: start;
+  transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gcx-label-word {
+  grid-area: 1 / 1;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+
+.gcx-label-word[data-on] {
+  opacity: 1;
+  transition: opacity 0.2s ease 0.1s;
+}
+
+.gcx-label-morph[data-shrink] {
+  transition-delay: 0.08s;
+}
+
+/* Satellite toast straddling the bottom-left edge */
+.gcx-satellite-wrap {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.gcx-satellite-toast {
+  box-shadow: var(--ss-shadow-satellite);
+}
