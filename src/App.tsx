@@ -9,7 +9,7 @@ import {
   ChevronDown,
   Code2,
   Compass,
-  FolderGit2,
+
   MapPin,
   Rocket,
   Terminal,
@@ -20,7 +20,7 @@ import {
   COMMUNITY_META,
   FAQS,
   HOW_IT_WORKS,
-  INITIATIVES,
+
   OPEN_ROLES,
   PROGRAMS,
   STATS_STRIP,
@@ -35,22 +35,18 @@ import { TerminalStageDemo } from './components/stageshow/TerminalStageDemo'
 import { SpotlightCard } from './components/kobra/SpotlightCard'
 import { useUiSound } from './lib/useUiSound'
 
-const PROJECT_FILTERS = ['All', 'Web', 'DSA Tools', 'AI/ML', 'Hackathon'] as const
 
 function GlobalCodeXContent() {
   const { playClick, playTab } = useUiSound()
   const [activeProgramId, setActiveProgramId] = useState<string>(PROGRAMS[0].id)
-  const [projectFilter, setProjectFilter] = useState<(typeof PROJECT_FILTERS)[number]>('All')
+
   const [eventTab, setEventTab] = useState<'upcoming' | 'past'>('upcoming')
   const [openFaq, setOpenFaq] = useState<number | null>(0)
   const [privacyOpen, setPrivacyOpen] = useState(false)
 
   const activeProgram = PROGRAMS.find((p) => p.id === activeProgramId) ?? PROGRAMS[0]
 
-  const filteredInitiatives =
-    projectFilter === 'All'
-      ? INITIATIVES
-      : INITIATIVES.filter((item) => item.category === projectFilter)
+
 
   const handleJoinTrack = () => {
     playClick()
