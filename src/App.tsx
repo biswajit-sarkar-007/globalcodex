@@ -448,7 +448,7 @@ function GlobalCodeXContent() {
         </section>
 
         {/* PROJECTS & INITIATIVES */}
-        <section id="projects" className="border-t border-neutral-200 bg-white py-24">
+        {/* <section id="projects" className="border-t border-neutral-200 bg-white py-24">
           <div className="mx-auto max-w-[1200px] space-y-10 px-5 sm:px-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
               <div className="space-y-3">
@@ -528,7 +528,7 @@ function GlobalCodeXContent() {
               ))}
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* EVENTS & OPPORTUNITIES */}
         <section id="events" className="border-t border-neutral-200 bg-[#fafafa] py-24">
@@ -538,8 +538,8 @@ function GlobalCodeXContent() {
                 <div className="font-mono text-[12px] text-neutral-500">// events_and_kickoff</div>
                 <h2 className="type-display-xl">Inaugural schedule.</h2>
                 <p className="type-body max-w-xl text-neutral-600">
-                  We haven&apos;t conducted any events yet — Cohort 01 is our starting line. Reserve
-                  your spot for our first sessions below.
+                  We haven&apos;t conducted any events yet. Reserve your spot for our first
+                  sessions below
                 </p>
               </div>
 
@@ -551,8 +551,8 @@ function GlobalCodeXContent() {
                     setEventTab('upcoming')
                   }}
                   className={`rounded-full px-4 py-1.5 text-[13px] font-medium transition-colors ${eventTab === 'upcoming'
-                      ? 'bg-neutral-950 text-white'
-                      : 'text-neutral-600 hover:text-neutral-950'
+                    ? 'bg-neutral-950 text-white'
+                    : 'text-neutral-600 hover:text-neutral-950'
                     }`}
                 >
                   Upcoming ({UPCOMING_EVENTS.length})
@@ -564,8 +564,8 @@ function GlobalCodeXContent() {
                     setEventTab('past')
                   }}
                   className={`rounded-full px-4 py-1.5 text-[13px] font-medium transition-colors ${eventTab === 'past'
-                      ? 'bg-neutral-950 text-white'
-                      : 'text-neutral-600 hover:text-neutral-950'
+                    ? 'bg-neutral-950 text-white'
+                    : 'text-neutral-600 hover:text-neutral-950'
                     }`}
                 >
                   Past (0)
@@ -595,7 +595,7 @@ function GlobalCodeXContent() {
                 </h3>
                 <p className="mx-auto max-w-md type-body text-neutral-600">
                   Global CodeX is starting fresh in 2025. We keep our history 100% honest — once
-                  our Cohort 01 Orientation wraps up, event recaps and gallery photos will live here.
+                  our program &  Orientation wraps up, event recaps and gallery photos will live here.
                 </p>
                 <div className="flex justify-center pt-2">
                   <BorderBeam size="sm" colorVariant="colorful" strength={0.7} theme="light">
@@ -646,7 +646,7 @@ function GlobalCodeXContent() {
                 </div>
                 <div className="space-y-3 pt-8">
                   <h3 className="font-display text-[26px] font-medium leading-[1.1] tracking-[-0.03em] text-neutral-950">
-                    Help shape Cohort 01 from day one.
+                    Help shape   from day one.
                   </h3>
                   <p className="text-[14.5px] leading-relaxed text-neutral-700">
                     No prior leadership title required — just consistency, curiosity, and willingness
@@ -787,7 +787,7 @@ function GlobalCodeXContent() {
             <p className="type-body text-neutral-600">
               Global CodeX collects only the details you enter in the Join Us or Contact forms
               (name, email, college/year, and track interests). We use this solely to coordinate
-              Cohort 01 onboarding, study circles, and community updates. We never sell, rent, or
+              onboarding, study circles, and community updates. We never sell, rent, or
               share your information with third-party marketers.
             </p>
             <div className="flex justify-end pt-2">

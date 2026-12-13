@@ -50,9 +50,9 @@ export const COMMUNITY_META = {
   tagline: "Code Without Borders",
   foundedYear: "2025",
   location: "Krishnanagar, West Bengal",
-  campus: "Serving GKC Campus & beyond",
+  campus: "krishnanagar West Bengal",
   model: "Independent · Non-Profit · Student-Driven",
-  email: "biswajit.codes@gmail.com",
+  email: "sayak4g@gmail.com",
   linkedinUrl: "https://www.linkedin.com/company/globalcodex/posts/",
   whatsappUrl: "https://chat.whatsapp.com/JzqsXlSYcfrKKJuj5h0ILb",
   heroSubtext:
@@ -63,7 +63,7 @@ export const COMMUNITY_META = {
 
 export const STATS_STRIP = [
   { label: "FOUNDED", value: "2025", detail: "Brand-new independent launch" },
-  { label: "BASE", value: "Krishnanagar, WB", detail: "GKC Campus & beyond" },
+  { label: "BASE", value: "Krishnanagar, WB", detail: "all over west bengal" },
   { label: "STATUS", value: "Now Open", detail: "Accepting founding members" },
   { label: "COST", value: "100% Free", detail: "Non-profit & student-led" },
 ];
@@ -151,7 +151,7 @@ export const PROGRAMS: ProgramItem[] = [
       "Verified updates on upcoming hackathons, coding contests, internship openings, and student developer programs — without noisy spam.",
     whoItIsFor: "Every member looking to stay ahead of deadlines and registrations.",
     cadence: "Curated weekly digest & urgent deadline pings",
-    prerequisite: "Open to all Cohort 01 members",
+    prerequisite: "Open to all   members",
     outcome: "Never miss a hackathon or internship deadline",
     highlights: ["Curated deadlines", "Internship & fellowship radar", "Regional & national events"],
   },
@@ -209,7 +209,7 @@ export const INITIATIVES: ProjectInitiative[] = [
     category: "Hackathon",
     status: "Open for Contributors",
     description:
-      "A clean full-stack + AI starter template so Cohort 01 squads can skip setup boilerplate during 24-hour sprints.",
+      "A clean full-stack + AI starter template so   squads can skip setup boilerplate during 24-hour sprints.",
     stack: ["Next.js", "FastAPI", "Python"],
     linkLabel: "Propose Features",
     linkHref: "#join",
@@ -237,7 +237,7 @@ export const UPCOMING_EVENTS: EventItem[] = [
     location: "Krishnanagar (GKC Campus) & Online",
     description:
       "Our very first community session. Meet fellow founding students, vote on weekly timings, and pick your primary learning track.",
-    ctaLabel: "Reserve Spot in Cohort 01",
+    ctaLabel: "Reserve Spot in event",
   },
   {
     id: "dsa-circle-01",
@@ -293,7 +293,7 @@ export const OPEN_ROLES: OpenRole[] = [
 export const FAQS: FaqItem[] = [
   {
     q: "Have you conducted any events yet?",
-    a: "No — Global CodeX is brand new (founded in 2025). We don't inflate numbers or invent past events. Cohort 01 Orientation is our very first session, and you can be part of it from day one.",
+    a: "No — Global CodeX is brand new (founded in 2025). We don't inflate numbers or invent past events.   ",
   },
   {
     q: "Is Global CodeX free to join?",
